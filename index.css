@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{color-scheme: dark;}
+.card{ @apply rounded-xl2 shadow-card bg-black/30 backdrop-blur border border-islamic-gold/30; }
+.btn{ @apply px-4 py-2 rounded-xl2 border border-islamic-gold/40 hover:bg-white/5; }
+.h1{ @apply text-3xl font-bold text-islamic-gold; }
